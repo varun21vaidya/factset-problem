@@ -1,0 +1,13 @@
+{
+  "name": "factset",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Varun Vaidya",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  }
+}
